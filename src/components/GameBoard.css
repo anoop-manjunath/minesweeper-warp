@@ -1,0 +1,13 @@
+.game-board {
+  display: grid;
+  gap: 0;
+  border: 3px solid;
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  background-color: #c0c0c0;
+  margin: 20px auto;
+  width: fit-content;
+  padding: 10px;
+}

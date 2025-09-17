@@ -1,0 +1,104 @@
+.game-header {
+  background-color: #c0c0c0;
+  border: 3px solid;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  border-right-color: #808080;
+  border-bottom-color: #808080;
+  padding: 15px;
+  margin: 20px auto;
+  width: fit-content;
+  min-width: 300px;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.mine-counter {
+  font-family: 'Courier New', monospace;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #000000;
+  color: #ff0000;
+  padding: 5px 10px;
+  border: 2px solid;
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+}
+
+.game-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.status-button {
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  border: 2px solid;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  border-right-color: #808080;
+  border-bottom-color: #808080;
+  background-color: #c0c0c0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.status-button:active {
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+}
+
+.status-text {
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.difficulty-selector select {
+  padding: 5px;
+  border: 2px solid;
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+  background-color: #c0c0c0;
+  font-size: 12px;
+}
+
+.controls {
+  text-align: center;
+}
+
+.new-game-button {
+  padding: 8px 16px;
+  border: 2px solid;
+  border-top-color: #ffffff;
+  border-left-color: #ffffff;
+  border-right-color: #808080;
+  border-bottom-color: #808080;
+  background-color: #c0c0c0;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.new-game-button:active {
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #ffffff;
+  border-bottom-color: #ffffff;
+}
